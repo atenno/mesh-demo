@@ -1,38 +1,42 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Mesh + Coinbase Demo (Quick Start)
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+A minimal Next.js app that uses the Mesh Connect Web Link SDK to:
+- Connect a Coinbase sandbox account
+- Pay $50 in USDC to a test wallet via Link UI
+- Read portfolio (holdings) via Mesh API
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## What you need
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Node.js 18 or 20 (LTS recommended)
+- Mesh Client ID and Sandbox API Key 
 
-## Learn More
+## Get the code
+```
+git clone https://github.com/atenno/mesh-demo.git
+cd mesh-demo
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Install Dependencies
+```
+npm install
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Setup Local Enviroment
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+# macOS/Linux
+cp .env.example .env.local
+# Windows (PowerShell)
+copy .env.example .env.local
+```
 
-## Deploy on Vercel
+Next, open the `.env.local` file and add in your Mesh Client ID and Sandbox API keys. 
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Run the app
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
-
+Use `npm run dev` to start the app and visit [http://localhost:3000](http://localhost:3000) to view.
 
